@@ -1,0 +1,42 @@
+{
+  "methods": [
+    "iid",
+    "RP",
+    "PG4096",
+    "PG8192"
+  ],
+  "counts": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "node_counts": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "repetitions": 40,
+  "dimension": 5,
+  "input_dimension": 5,
+  "ell": 0.4,
+  "primary_power": 15,
+  "scramble": false,
+  "skipped_points": 0,
+  "refinement_powers": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "common_core_sha256": "143e5f24ad6acda375f234ed9c2c47ca8d3a4c338ae524c7435cad3417068194",
+  "seeds_unchanged": true,
+  "main_RP_and_CVS_initializations_paired": false,
+  "seed_base": 2026110101,
+  "gibbs_seed": null,
+  "order_seed": 2026110103,
+  "name": "matern",
+  "result_directory": "results",
+  "figure": "polynomial_interpolation"
+}

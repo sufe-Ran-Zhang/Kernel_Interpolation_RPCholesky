@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "three_kernels_use_same_dense_core": true,
+  "determinant_trajectory_checks": 12,
+  "unit_diagonal_bitwise_replays": 6,
+  "maximum_factor_error": 4.440892098500626e-16,
+  "legacy_green_rng_preserved": true,
+  "green_screen_exact_trajectory_checks": 3,
+  "original_unit_core_sha256": "143e5f24ad6acda375f234ed9c2c47ca8d3a4c338ae524c7435cad3417068194",
+  "common_core_sha256": "143e5f24ad6acda375f234ed9c2c47ca8d3a4c338ae524c7435cad3417068194",
+  "canonical_core_function_objects_identical": true,
+  "original_green_kernel_and_sampling_law_preserved": true
+}

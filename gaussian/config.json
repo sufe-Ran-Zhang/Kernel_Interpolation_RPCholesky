@@ -1,0 +1,46 @@
+{
+  "methods": [
+    "iid",
+    "RP",
+    "PG2048",
+    "PG4096",
+    "Gibbs10",
+    "Gibbs50"
+  ],
+  "counts": [
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "node_counts": [
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "repetitions": 40,
+  "dimension": 2,
+  "input_dimension": 3,
+  "ell": 0.31,
+  "primary_power": 15,
+  "scramble": false,
+  "skipped_points": 0,
+  "refinement_powers": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "common_core_sha256": "143e5f24ad6acda375f234ed9c2c47ca8d3a4c338ae524c7435cad3417068194",
+  "seeds_unchanged": true,
+  "main_RP_and_CVS_initializations_paired": false,
+  "seed_base": 2026110241,
+  "gibbs_seed": 2026110401,
+  "order_seed": 2026110412,
+  "name": "gaussian",
+  "result_directory": "results",
+  "figure": "smile_interpolation"
+}

@@ -1,4 +1,4 @@
-# Three numerical experiments
+# Kernel Interpolation with Continuous Randomly Pivoted Cholesky
 
 | Folder | Paper output | Preserved current data |
 |---|---|---|
